@@ -6,7 +6,7 @@
 
 **Nama Proyek:** Web Portofolio kelas 11
 
-**Link Vercel:** []
+**Link Vercel:** [https://keseleo-kelas-xi.vercel.app/]
 
 ---
 

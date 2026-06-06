@@ -13,7 +13,7 @@ export const PERSONAL_INFO = {
   
   // Avatar URL - Isi dengan URL gambar atau path file di folder public (contoh: "/foto_profil.jpg")
   // Jika dikosongkan, akan menampilkan inisial nama
-  avatarUrl: "/public/Stiker patrik.jpg",
+  avatarUrl: "./assets/stikerPtrik.jpg",
   
   // Social Media Links
   socialMedia: {

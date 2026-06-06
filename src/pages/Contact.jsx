@@ -183,7 +183,7 @@ function Contact() {
         <div className="contact-details-grid">
           <div className="contact-detail-card">
             <span className="contact-detail-icon">
-              <img className="logo-contact" src="/public/logo/mail.png" />
+              <img className="logo-contact" src="/assets/logo/mail.png" />
             </span>
             <h3>Email</h3>
             <p>{PERSONAL_INFO.email}</p>
@@ -191,7 +191,7 @@ function Contact() {
           <div className="contact-detail-card">
             <span className="contact-detail-icon">
               
-                <img className="logo-contact" src="/public/logo/whatsapp.png" />
+                <img className="logo-contact" src="/assets/logo/whatsapp.png" />
               
 
             </span>
@@ -200,7 +200,7 @@ function Contact() {
           </div>
           <div className="contact-detail-card">
             <span className="contact-detail-icon">
-              <img className="logo-contact" src="/public/logo/map.png"/>
+              <img className="logo-contact" src="/assets/logo/map.png"/>
             </span>
             <h3>Lokasi</h3>
             <p>{PERSONAL_INFO.location}</p>

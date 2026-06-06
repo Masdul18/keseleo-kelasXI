@@ -34,20 +34,20 @@ function About() {
         <h2 className="section-title">Informasi Kontak</h2>
         <div className="contact-info-grid">
           <div className="contact-info-item">
-            <img className="logo-contact" src=""/>
+            <img className="logo-contact" src="/assets/logo/mail.png"/>
 
             <span>{PERSONAL_INFO.email}</span>
           </div>
           <div className="contact-info-item">
-            <img className="logo-contact" src=""/>
+            <img className="logo-contact" src="/assets/logo/whatsapp.png"/>
             <span>{PERSONAL_INFO.phone}</span>
           </div>
           <div className="contact-info-item">
-            <img className="logo-contact" src="" />
+            <img className="logo-contact" src="/assets/logo/map.png" />
             <span>{PERSONAL_INFO.location}</span>
           </div>
           <div className="contact-info-item">
-            <img className="logo-contact" src="" />
+            <img className="logo-contact" src="/assets/logo/school.png" />
             <span>{PERSONAL_INFO.school}</span>
           </div>
         </div>

@@ -61,7 +61,7 @@ function Home() {
               rel="noopener noreferrer"
               className="social-link"
             >
-              <img className="logo-contact" src="/public/logo/whatsapp.png" />
+              <img className="logo-contact" src="/assets/logo/whatsapp.png" />
               Instagram
             </a>
           )}
@@ -83,7 +83,7 @@ function Home() {
               rel="noopener noreferrer"
               className="social-link"
             >
-                <img className="logo-contact" src="/public/logo/whatsapp.png" />
+                <img className="logo-contact" src="/assets/logo/whatsapp.png" />
               youtube
             </a>
           )}

@@ -13,7 +13,7 @@ export const PERSONAL_INFO = {
   
   // Avatar URL - Isi dengan URL gambar atau path file di folder public (contoh: "/foto_profil.jpg")
   // Jika dikosongkan, akan menampilkan inisial nama
-  avatarUrl: "./assets/stikerPtrik.jpg",
+  avatarUrl: "/stikerPtrik.jpg",
   
   // Social Media Links
   socialMedia: {
@@ -90,7 +90,7 @@ export const PROJECTS = [
     link:"https://dashboard-css-modules.vercel.app/",
     technologies: ["HTML", "CSS", "JavaScript"],
     // Project Image - Isi dengan URL gambar atau path file di folder public (contoh: "/project1.jpg")
-    projectImage: "",
+    projectImage: "/assets/Project-image/dashboard.png",
     year: "2025"
   },
   {
@@ -99,7 +99,7 @@ export const PROJECTS = [
     semester: "Semester 2",
     description: "membuat aplikasi kasir sederhana",
     link:"https://mini-kasir-kantin.vercel.app/",
-    projectImage: "",
+    projectImage: "/assets/Project-image/menuKantin.png",
     year: "2025"
   },
   {
@@ -108,7 +108,7 @@ export const PROJECTS = [
     semester: "Semester 2",
     description: "membuat halaman card sederhana dan memodifikasinya",
     link: "",
-    projectImage: "",
+    projectImage: "/assets/Project-image/card.png",
     year: "2025"
   },
   {
@@ -117,7 +117,7 @@ export const PROJECTS = [
     semester: "Semester 2",
     description: "membuat halaman web berupa data siswa.",
     link:"",
-    projectImage: "",
+    projectImage: "/assets/Project-image/tabelData.png",
     year: "2026"
   },
   {
@@ -126,7 +126,7 @@ export const PROJECTS = [
     semester: "kelas 10, 12",
     description: "ujian tahfidz yang wajib setiap semester sekali",
     link:"https://www.youtube.com/playlist?list=PLQdOcyZz3_KSEOloM0usYk3UcSpDK-I9f",
-    projectImage: "",
+    projectImage: "/assets/Project-image/tamnelBambang.png",
     year: "2026"
   },
   {
@@ -135,7 +135,7 @@ export const PROJECTS = [
     semester: "Semester 1",
     description: "membuat simulasi looping dengan vanila javascript berkedok lampu lalu lintas",
     link:"",
-    projectImage: "",
+    projectImage: "/assets/Project-image/lamtas.png",
     year: "2026"
   },
   {
@@ -144,7 +144,7 @@ export const PROJECTS = [
     semester:"semester 1",
     description:"🫥🫥🫥",
     link:"https://www.youtube.com/playlist?list=PLQdOcyZz3_KSj3mJtkv8KI5E-yt_41yLi",
-    projectImage: ""
+    projectImage: "/assets/Project-image/perdi-wadaw-xp.png",
   }
 ];
 

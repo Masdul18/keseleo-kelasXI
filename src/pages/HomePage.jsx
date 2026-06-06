@@ -70,19 +70,19 @@ function HomePage() {
             
             <div className="contact-info-grid">
               <div className="contact-info-item">
-            <img className="logo-contact" src="/public/logo/mail.png" />
+            <img className="logo-contact" src="/assets/logo/mail.png" />
                 <span>{PERSONAL_INFO.email}</span>
               </div>
               <div className="contact-info-item">
-             <img className="logo-contact" src="/public/logo/whatsapp.png" />
+             <img className="logo-contact" src="/assets/logo/whatsapp.png" />
                 <span>{PERSONAL_INFO.phone}</span>
               </div>
               <div className="contact-info-item">
-            <img className="logo-contact" src="/public/logo/map.png" />
+            <img className="logo-contact" src="/assets/logo/map.png" />
                 <span>{PERSONAL_INFO.location}</span>
               </div>
               <div className="contact-info-item">
-            <img className="logo-contact" src="/public/logo/school.png" />
+            <img className="logo-contact" src="/assets/logo/school.png" />
                 <span>{PERSONAL_INFO.school}</span>
               </div>
             </div>
@@ -155,17 +155,17 @@ function HomePage() {
 
           <div className="contact-details-grid">
             <div className="contact-detail-card">
-            <img className="logo-contact" src="/public/logo/mail.png" />
+            <img className="logo-contact" src="/assets/logo/mail.png" />
               <h3>Email</h3>
               <p>{PERSONAL_INFO.email}</p>
             </div>
             <div className="contact-detail-card">
-            <img className="logo-contact" src="/public/logo/whatsapp.png" />
+            <img className="logo-contact" src="/assets/logo/whatsapp.png" />
               <h3>Telepon</h3>
               <p>{PERSONAL_INFO.phone}</p>
             </div>
             <div className="contact-detail-card">
-            <img className="logo-contact" src="/public/logo/map.png" />
+            <img className="logo-contact" src="/assets/logo/map.png" />
               <h3>Lokasi</h3>
               <p>{PERSONAL_INFO.location}</p>
             </div>
